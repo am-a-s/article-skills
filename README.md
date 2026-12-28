@@ -1,13 +1,20 @@
-# مهارت‌های مقاله‌نویسی
+# Academic Writing Skills
 
-هر پوشه یک مهارت مستقل دارد. برای اجرا، دستور `SKILL.md` را با ورودی `tests/inputs.md` به مدل بدهید. سپس پاسخ را با نمونه و معیار ارزیابی در `tests/review.md` مقایسه کنید.
+Nine independent skills for drafting and reviewing sections of a research paper. Each skill includes instructions in English and a test case with a sample response in Persian.
 
-1. [عنوان](./article-title/)
-2. [کلیدواژه‌ها](./article-keywords/)
-3. [چکیده](./article-abstract/)
-4. [مقدمه](./article-introduction/)
-5. [مرور ادبیات](./article-literature-review/)
-6. [روش پژوهش](./article-methodology/)
-7. [نتایج](./article-results/)
-8. [نتیجه‌گیری](./article-conclusion/)
-9. [ضمائم](./article-appendices/)
+## Skills
+
+1. [Title](./article-title/)
+2. [Keywords](./article-keywords/)
+3. [Abstract](./article-abstract/)
+4. [Introduction](./article-introduction/)
+5. [Literature Review](./article-literature-review/)
+6. [Methodology](./article-methodology/)
+7. [Results](./article-results/)
+8. [Conclusion](./article-conclusion/)
+9. [Appendices](./article-appendices/)
+
+## Test a skill
+
+1. Choose a section and give the model the instructions in `SKILL.md` and the input in `tests/inputs.md`.
+2. Compare the response with the sample output and evaluation criteria in `tests/review.md`.
